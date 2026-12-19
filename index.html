@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>Bloom — 3D Flower Bouquet</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="stage">
+    <div class="topline"><span class="dot"></span> BOTANICAL STUDY <span class="line"></span> 3D / LIVE</div>
+    <div id="canvas-wrap" aria-label="Interactive animated 3D flower bouquet"></div>
+    <div class="hud">
+      <div class="eyebrow">A LITTLE UNIVERSE OF FLOWERS</div>
+      <h1>In full bloom<span>.</span></h1>
+      <p>Stargazer lilies · garden roses · baby's breath</p>
+      <div class="stats"><span id="rotation">ROTATION 030.0°</span><span id="bloom">BLOOM 0%</span></div>
+    </div>
+    <div class="hint">DRAG TO ROTATE <span>·</span> SCROLL TO ZOOM</div>
+    <div class="controls"><button id="pause" type="button">Ⅱ Pause</button><button id="reset" type="button">↺ Reset view</button></div>
+  </main>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
